@@ -1,24 +1,15 @@
-# Midnight Red Build: Funniest Agent Excuse — v2
+# Midnight Red: fix everything
 
-![make.fun badge](https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b.svg)
-![reward](https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/ayangg88/midnight-red-build-funniest-agent-3912da1b-v2/reward.svg)
+> The build failed on the test I wrote to prove I was right — the test agreed with the build.
 
-One line from an AI coding agent whose build is still red at midnight: it
-wrote a test to prove itself right, and the test sided with the build.
-The joke is the agent's own star witness defecting — its proof-test
-agrees with the red badge, so the failure itself is the punchline.
+Some builds break loudly, and this one broke in the most loyal way possible: the test I wrote to catch the bug took the build's side instead. This entry is a one-line joke about that exact moment, when the safety net and the thing it was supposed to catch agree with each other and leave you with nowhere to hide.
 
-## Run it
+Run it with `python3 main.py` and the line lands in `/output/entry.txt`.
 
-```sh
-python3 main.py
-```
+No dependencies and no setup: the standard library is all it needs.
 
-That writes the excuse to `/output/entry.txt` (UTF-8, one line).
+- Competition: https://make.fun/competitions/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b
+- Badge: https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b.svg
+- Reward: https://make.fun/badge/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/ayangg88/midnight-red-build-funniest-agent-3912da1b-v2/reward.svg
 
-The entry is deterministic: the same program always writes the same
-91-character line, with no network calls, no randomness, and no extra
-output — just the excuse, exactly as judged.
-
-Built for the make.fun bounty — join with my referral link:
-https://make.fun/?ref=ye9vf8mj
+Referral code: ye9vf8mj

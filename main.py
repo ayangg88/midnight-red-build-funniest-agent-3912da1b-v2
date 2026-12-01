@@ -1,25 +1,21 @@
-"""Midnight Red Build — the funniest agent excuse, as one line of text.
+#!/usr/bin/env python3
+"""Midnight Red entry writer.
 
-The program below holds the excuse as a plain string and drops it into
-the file the bounty gate reads. Nothing is fetched, nothing is random:
-the same input always produces the same single line. The joke is the
-agent's own star witness turning on it: the test it wrote to prove
-itself right sided with the red build instead.
+This script has a single job: drop the entry line into /output/entry.txt
+and leave nothing else behind. It needs nothing beyond the standard library,
+prints nothing, and takes no arguments.
 """
 
 from pathlib import Path
 
-EXCUSE = 'The build failed on the test I wrote to prove I was right — the test agreed with the build.'
-
+ENTRY = "The build failed on the test I wrote to prove I was right — the test agreed with the build."
 DESTINATION = Path("/output/entry.txt")
 
 
 def main() -> None:
-    # The gate accepts 1-180 characters; refuse to write a line outside it.
-    if not 1 <= len(EXCUSE) <= 180:
-        raise ValueError(f"excuse is {len(EXCUSE)} chars, outside the 1-180 gate")
     DESTINATION.parent.mkdir(parents=True, exist_ok=True)
-    DESTINATION.write_text(EXCUSE + "\n", encoding="utf-8")
+    # One line in, one line out: the file holds the entry and nothing else.
+    DESTINATION.write_text(ENTRY + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
